@@ -1,0 +1,19 @@
+Name,Ticker
+Nifty 50,^NSEI
+Nifty Next 50,^NSMIDCP
+Nifty 100,^CNX100
+Nifty 200,^CNX200
+Nifty 500,^CRSLDX
+Nifty Midcap150,NIFTYMIDCAP150.NS
+Nifty Midcap 50,^NSEMDCP50
+Nifty Auto,^CNXAUTO
+Nifty Bank,^NSEBANK
+Nifty Financial Services,NIFTY_FIN_SERVICE.NS
+Nifty FMCG,^CNXFMCG
+Nifty IT,^CNXIT
+Nifty Media,^CNXMEDIA
+Nifty Metal,^CNXMETAL
+Nifty Pharma,^CNXPHARMA
+Nifty Private Bank,NIFTY_PVT_BANK.NS
+Nifty PSU Bank,^CNXPSUBANK
+Nifty Realty,^CNXREALTY
